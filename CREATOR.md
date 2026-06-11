@@ -1,56 +1,62 @@
-# Creator Profile — Alwi Batarilan
+<!-- HYPERFRAMES_SETUP_INCOMPLETE -->
+<!-- ^ Leave this marker until /setup is complete. It tells Claude to greet a new user
+     and run onboarding before any video work. The setup skill removes it when finished. -->
+
+# Creator Profile — _(your name)_
 
 Your identity, positioning, and workflow for video work in this workspace. **Read this before every video task** (alongside `PREFERENCES.md`). Use it for on-screen text, niche framing, and workflow assumptions.
 
-> This profile has been pre-filled as a starting point. Anything marked _(confirm)_ should be checked or replaced. To seed the style-learning loop, run `/study-creator <url>` on a few reels you love, or run `/setup` any time to redo the interview.
+> 🚧 **This file is a blank template.** Run `/setup` (or just tell Claude "help me get set up") and it will fill these sections in from a short interview. You can also edit it by hand any time.
 
 ## Identity
 
-- **Name on-screen**: Alwi Batarilan
-- **Brand**: AI Authority Engine (AAE)
-- **Instagram**: _(confirm handle)_
-- **TikTok**: _(confirm handle)_
-- **YouTube**: _(confirm handle — daily AI avatar channel)_
-- **X / other**: _(confirm handle or "—")_
+- **Name on-screen**: _(your display name)_
+- **Instagram**: _(@handle or "—")_
+- **TikTok**: _(handle or "—")_
+- **YouTube**: _(handle or "—")_
+- **X / other**: _(handle or "—")_
 
 When putting handles on-screen (lower-thirds, outros, end-cards), use the platform-appropriate handle.
 
 ## Platform priority
 
-Short-form vertical is the default surface: Instagram Reels, TikTok, and YouTube Shorts at **9:16, 1080x1920**. The daily YouTube avatar channel may also use 16:9 for long-form; set per project.
+_(Which platform(s) matter most, and the default aspect ratio. Most short-form creators default to **9:16 vertical, 1080×1920**. Set during /setup.)_
 
 ## Content niche
 
-AI content creation, specifically AI Twin and faceless AI avatar workflows, taught and showcased through AI Authority Engine. Core brand positioning is the "Faceless Blue Ocean Strategy of 2026." Assume this niche for new videos unless told otherwise.
+_(What you make videos about — e.g. AI tools, fitness, cooking, finance, comedy. Set during /setup. When planning a new video, the assistant assumes this niche unless told otherwise.)_
 
 ## On-camera mix
 
-Both, driven by AI avatars rather than live face-cam:
+_(Do you appear on camera, go faceless, or both? Set during /setup.)_
 
-- **AI avatar talking-head** (generated in HeyGen) is the usual on-screen presenter. Treat the rendered avatar clip as the source of truth and build the visual layer on top of it.
-- **Faceless** motion-graphics + AI TTS narration for b-roll-style or explainer segments.
+- **Face-cam** → use `/short-form-video` face-mode choreography (BOTTOM / FULLSCREEN modes).
+- **Faceless** → motion graphics + AI TTS narration (`npx hyperframes tts`) or screen-recordings.
 
 ## Workflow — division of labor
 
-You generate the AI avatar talking-head clip (HeyGen) and bring it in as the source layer. The assistant builds the motion-graphics and visual layer on top, and does NOT recut your audio, remove pauses, or change pacing on the avatar track. For faceless segments, the assistant assembles motion graphics, TTS narration, and SFX from scratch.
+_(Set during /setup. Two common modes:)_
+
+- **You record + pre-edit your own speaking video** → it's the source of truth; the assistant builds the visual layer on top and does NOT cut your audio, remove pauses, or change your pacing.
+- **You build from scratch with the assistant** → motion graphics, TTS narration, screen-recordings assembled together.
 
 ## Brand identity
 
-Premium, high-contrast, "authority" positioning. Starter brand tokens live in `assets/brand-tokens.css` (dark premium defaults are in place; replace with exact AAE hex values when confirmed).
+_(Colors, fonts, logo. Often a blank slate at the start — `assets/brand-tokens.css` fills in over time. Set initial values during /setup.)_
 
 ## Inspiration creators
 
-Studied creators live in [`_reference/creator-library/`](_reference/creator-library/). Paste a TikTok / Reel / Short URL and run `/study-creator <url>` to add one. At build time, name a creator to apply their style fingerprint to the visual layer.
+_(Studied creators live in [`_reference/creator-library/`](_reference/creator-library/). Paste a TikTok / Instagram Reel / YouTube Short URL and run `/study-creator <url>` to add one. At build time, name a creator — "build this like @handle" — to apply their style fingerprint to the visual layer. /setup seeds your first few here.)_
 
 ## Posting cadence & length defaults
 
-- _Cadence_: daily for the YouTube avatar channel; short-form as produced.
-- _Default length_: 15 to 45s for short-form vertical. Adjust per video.
+- _Cadence_: _(TBD — set during /setup)_
+- _Default length_: 15–45s short-form vertical is a common sweet spot. Adjust per video.
 - _Default fps_: 30 (matches TikTok + Instagram defaults).
 
 ## Project slug convention
 
-**Topic-only, kebab-case.** Each video gets a new subfolder under `video-projects/<topic-slug>/`. Examples: `faceless-blue-ocean`, `ai-twin-intro`, `tool-of-the-week`. Keep slugs short and scannable.
+**Topic-only, kebab-case.** Each video gets a new subfolder under `video-projects/<topic-slug>/`. Examples: `ai-agents-intro`, `prompting-101`, `tool-of-the-week`. Keep slugs short and descriptive — scannable at a glance in `ls video-projects/`.
 
 ---
 
