@@ -48,10 +48,10 @@ Don't block on a perfect environment — note anything missing, tell them how to
 
 ### Step 2 — Creator interview
 
-Ask, ideally in **one `AskUserQuestion` batch**, the essentials. Keep options concrete; let them free-type when needed:
+Ask these **one question at a time** — send one question, wait for the user's answer, then send the next. Do NOT batch them or list them all at once; this keeps the onboarding guided and easy to follow. Keep options concrete; let them free-type when needed:
 
 1. **Name on-screen** — what name (or brand name) appears in outros/lower-thirds?
-2. **Handles** — Instagram / TikTok / YouTube / X (whichever they have; "—" for none).
+2. **Handles** — Instagram / TikTok / YouTube / Facebook / X (whichever they have; "—" for none).
 3. **Platform priority** — TikTok-first / Reels-first / Shorts-first / cross-post all. (Drives default aspect ratio; default to 9:16 vertical 1080×1920 unless they say landscape.)
 4. **Content niche** — what their videos are about (AI, fitness, finance, cooking, comedy, etc.).
 5. **On-camera mix** — face-cam / faceless / both.
