@@ -1,0 +1,16 @@
+:root {
+  /* AAE starter palette — dark premium. Replace with exact brand hex values when confirmed. */
+  --brand-bg: #0a0a0f;
+  --brand-surface: #14141c;
+  --brand-surface-2: #1d1d28;
+  --brand-border: #2a2a38;
+  --brand-accent: #4f8cff;
+  --brand-accent-glow: rgba(79, 140, 255, 0.45);
+  --brand-warn: #ffb020;
+  --brand-text: #f5f6fa;
+  --brand-text-dim: #9aa0b0;
+
+  /* Typography — adjust to your brand fonts */
+  --font-mono: ui-monospace, Menlo, monospace;
+  --font-display: system-ui, sans-serif;
+}

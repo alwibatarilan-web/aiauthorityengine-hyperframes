@@ -1,0 +1,18 @@
+{
+  "name": "hyperframes-aae",
+  "version": "1.0.0",
+  "description": "AI Authority Engine short-form video editing workspace for Claude Code, built on HeyGen Hyperframes.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "preflight": "node scripts/preflight.mjs",
+    "preflight:all": "for d in video-projects/*/; do node scripts/preflight.mjs \"$d\" || true; done"
+  },
+  "keywords": ["hyperframes", "video", "short-form", "claude-code", "ai-authority-engine"],
+  "author": "Alwi Batarilan",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  }
+}
