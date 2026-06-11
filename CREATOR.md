@@ -14,6 +14,7 @@ Your identity, positioning, and workflow for video work in this workspace. **Rea
 - **Instagram**: _(@handle or "—")_
 - **TikTok**: _(handle or "—")_
 - **YouTube**: _(handle or "—")_
+- **Facebook**: _(profile/page or "—")_
 - **X / other**: _(handle or "—")_
 
 When putting handles on-screen (lower-thirds, outros, end-cards), use the platform-appropriate handle.
